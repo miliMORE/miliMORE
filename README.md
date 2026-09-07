@@ -1,26 +1,26 @@
-# Hi, I'm Collo (miliMORE) 👋
+# miliMORE
 
-Builder based in Kenya. I design and ship practical web apps — education tools, survey platforms, registries, and small SaaS products.
+**Clipboard chaos → shipped product.**
 
-## Skills
+I'm Collo — a Kenya-based builder who turns messy real-world workflows into web apps people actually use. Schools, surveys, registries, research ops, and the occasional SaaS experiment.
 
-- **Python** — Django, Flask
-- **TypeScript / Next.js** — App Router, Prisma, Auth.js
-- **Automation & ops** — scripting, deploy configs, data workflows
-- **Education / SaaS tooling** — fee systems, registries, collection platforms
+## Stack
 
-## Projects
+`Python` `Django` `Flask` · `TypeScript` `Next.js` `Prisma` · automation & deploys
 
-| Project | What it is |
-|---------|------------|
-| [DCollect](https://github.com/miliMORE/DCollect) | County public service salary & remuneration survey (Django) |
-| [LReg](https://github.com/miliMORE/LReg) | LCAF registry — Flask + SQLite |
-| [clever-bee-feesys](https://github.com/miliMORE/clever-bee-feesys) | School fee system for Clever Bee Academy (Django) |
-| [ShelfCast](https://github.com/miliMORE/shelfcast) | Private book → audio SaaS MVP (Next.js, Prisma, TTS) |
+## Featured projects
+
+| | |
+|---|---|
+| **[DCollect](https://github.com/miliMORE/DCollect)** | County salary & remuneration surveys (Django) |
+| **[ShelfCast](https://github.com/miliMORE/shelfcast)** | Owned books → private audio (Next.js + TTS) |
+| **[LReg](https://github.com/miliMORE/LReg)** | Learner / facilitator registry (Flask) |
+| **[clever-bee-feesys](https://github.com/miliMORE/clever-bee-feesys)** | School fee management (Django) |
+
+## Currently
+
+Building practical tools for education and research workflows in Kenya. Open to freelance & contract work.
 
 ## Connect
 
-- Twitter: [Collymore_254](https://twitter.com/Collymore_254)
-- GitHub: [miliMORE](https://github.com/miliMORE)
-
-Open to interesting freelance and contract work. Hireable.
+[Twitter / X](https://twitter.com/Collymore_254) · [GitHub](https://github.com/miliMORE)
