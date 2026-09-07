@@ -1,8 +1,8 @@
 # miliMORE
 
-**I build the tools that replace spreadsheets.**
+**Designing reliable software for complex workflows.**
 
-I'm Collo — a Kenya-based builder who turns messy real-world workflows into web apps people actually use. Schools, surveys, registries, research ops, and the occasional SaaS experiment.
+Kenya-based software engineer. I design and ship production web systems for education, research operations, and small SaaS products — with a focus on clarity, reliability, and real-world use.
 
 ## Stack
 
