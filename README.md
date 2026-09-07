@@ -1,17 +1,26 @@
-# Hi there! 👋
+# Hi, I'm Collo (miliMORE) 👋
 
-I'm Collins, and I'm enthusiastic about delving into the realm of software development and technology. My interests revolve around Linux, web development, and contributing to open-source projects.
+Builder based in Kenya. I design and ship practical web apps — education tools, survey platforms, registries, and small SaaS products.
 
 ## Skills
-- **Linux Administration**
-- **Web Development** (HTML, CSS, JavaScript)
-- **Version Control** (Git)
+
+- **Python** — Django, Flask
+- **TypeScript / Next.js** — App Router, Prisma, Auth.js
+- **Automation & ops** — scripting, deploy configs, data workflows
+- **Education / SaaS tooling** — fee systems, registries, collection platforms
 
 ## Projects
-- stay tuned
 
-## Connect with Me
-- LinkedIn: --
-- Twitter: https://twitter.com/Collymore_254
+| Project | What it is |
+|---------|------------|
+| [DCollect](https://github.com/miliMORE/DCollect) | County public service salary & remuneration survey (Django) |
+| [LReg](https://github.com/miliMORE/LReg) | LCAF registry — Flask + SQLite |
+| [clever-bee-feesys](https://github.com/miliMORE/clever-bee-feesys) | School fee system for Clever Bee Academy (Django) |
+| [ShelfCast](https://github.com/miliMORE/shelfcast) | Private book → audio SaaS MVP (Next.js, Prisma, TTS) |
 
-Feel free to explore my repositories and get in touch! 😊
+## Connect
+
+- Twitter: [Collymore_254](https://twitter.com/Collymore_254)
+- GitHub: [miliMORE](https://github.com/miliMORE)
+
+Open to interesting freelance and contract work. Hireable.
