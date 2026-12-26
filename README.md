@@ -1,26 +1,32 @@
-# miliMORE
+# Collins Milimo (`miliMORE`)
 
 **Designing reliable software for complex workflows.**
 
-Kenya-based software engineer. I design and ship production web systems for education, research operations, and small SaaS products — with a focus on clarity, reliability, and real-world use.
+Kenya-based software engineer and clinical research data specialist, and Developer at [Internet Congress](https://internetcongress.org). I design and ship production web systems for research operations, education, healthcare, and SaaS — with a focus on clarity, reliability, and real-world use.
+
+Portfolio: **[collymo.com](https://collymo.com)**
 
 ## Stack
 
-`Python` `Django` `Flask` · `TypeScript` `Next.js` `Prisma` · automation & deploys
+- **Web & Backend:** `Python` `Django` `Flask` · `TypeScript` `Next.js` `Astro` `Prisma` `Tailwind CSS`
+- **Data & Infra:** `PostgreSQL` `SQLite` `Docker` · automated deployments & Linux VPS
+- **Clinical Research Systems:** `Oracle Clinical One` `Rave` `REDCap` `CTMS` `Stata` `R`
 
-## Featured projects
+## Featured work
 
-| | |
+| Project | Description |
 |---|---|
-| **[DCollect](https://github.com/miliMORE/DCollect)** | County salary & remuneration surveys (Django) |
-| **[ShelfCast](https://github.com/miliMORE/shelfcast)** | Owned books → private audio (Next.js + TTS) |
-| **[LReg](https://github.com/miliMORE/LReg)** | Learner / facilitator registry (Flask) |
-| **[clever-bee-feesys](https://github.com/miliMORE/clever-bee-feesys)** | School fee management (Django) |
+| **[VERDICT](https://verdictethics.com)** *(Internet Congress)* | Ethics & scientific review committee platform ([source](https://github.com/miliMORE/VERDICT)) |
+| **[collymo.com](https://collymo.com)** | Personal portfolio & clinical research profile ([source](https://github.com/miliMORE/collymo-site)) |
+| **[DCollect](https://github.com/miliMORE/DCollect)** | County public-service salary & remuneration surveys (Django) |
+| **[ShelfCast](https://github.com/miliMORE/shelfcast)** | Owned books to private downloadable audio (Next.js + TTS) |
+| **[LReg](https://github.com/miliMORE/LReg)** | Learner & facilitator registry, schedules & attendance (Flask) |
+| **Clever Bee Nectar** | Production school fee management platform (Django + PostgreSQL) |
 
 ## Currently
 
-Building practical tools for education and research workflows in Kenya. Open to freelance & contract work.
+Building web platforms at [Internet Congress](https://internetcongress.org) alongside practical tools for clinical research, education, and field operations in Kenya. Open to select contract and consulting work.
 
 ## Connect
 
-[Twitter / X](https://twitter.com/Collymore_254) · [GitHub](https://github.com/miliMORE)
+[Website](https://collymo.com) · [LinkedIn](https://www.linkedin.com/in/collins-milimo-90a136284/) · [X / Twitter](https://x.com/Collymore_254) · [GitHub](https://github.com/miliMORE)
